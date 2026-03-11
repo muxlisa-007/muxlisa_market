@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form</title>
+<style>
+label{
+color:azure;
+front-weight:bold;
+}
+body{
+ background-color: darkviolet;   
+}
+input{
+    color:rgb(36, 43, 43);
+    front-weight:bold;
+}
+h1{
+    color:azure
+}
+</style>
+</head>
+<body>
+    <center>
+        <h1>UZUM MARKET</h1>
+    </center>
+    <center>
+<form action="./uzum.html">
+<label for="ism">Ism:</label>  
+<input type="text"
+name="ism"
+id="ism"
+placeholder="Ismingizni kiriting"
+required maxlength="20"
+minlength="2">
+<br>
+<br>
+<label for="yosh">Yosh:</label>
+<input type="number"
+name="Yosh"
+placeholder="Yoshingizni kiriting"
+id="yosh"
+min="7"
+max="100">
+<br>
+<br>
+<label for="mahsulot">Mahsulot:</label>
+<textarea name="mahsulot" id="mahsulot"
+rows="5"
+maxlength="120"></textarea>
+<br>
+<br>
+<label for="viloyat">viloyatingizni kiriting:</label>
+<select name="viloyat" id="viloyat">
+<option value=""
+disabled selected>Tanlang</option>
+<option value="Samarqand">Samarqand</option>
+<option value="toshkent">Toshkent</option>
+<option value="navoiy">Navoiy</option>
+<option value="buxoro">Buxoro</option>
+<option value="jizzax">Jizzax</option>
+<option value="xorazm">Xorazm</option>
+<option value="qoraqalpog'iston">Qoraqalpog'iston</option>
+<option value="qashqadaryo">Qashqadaryo</option>
+<option value="surxondaryo">Surxandaryo</option>
+<option value="farg'ona">Farg'ona</option>
+<option value="andijon">Andijon</option>
+<option value=""></option>
+</select>
+<br>
+<br>
+
+<button type="reset">Tozalash</button>
+
+<button type="submit">Yuborish</button>
+</center>
+ </form>
+</body>
+</html>
